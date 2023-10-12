@@ -23,7 +23,7 @@ This wiki will be broken into a few sections by topic. Please see the following 
 * Revisions should be mentioned in README, title blocks, and comments, as well as in the directory name. E.g. `cmp_pbb_reva`.
 * Some projects, such as PCBs, are considered subsystems themselves, and their name should reflect this. For example, the first revision of the IMU interface board is located under `ASTROS/subsystems/SENS/IMU/imu_i2b_reva`.
 ### Mechanical
-* Every mechanical design CADfile should be well-documented with designer, date and revision included.
+* Every mechanical design CAD file should be well-documented with designer, date, and revision included.
 ### Electrical
 * Every schematic should have a title block on the first page with RE, date, general description, etc.
 ### Software
