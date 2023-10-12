@@ -1,11 +1,11 @@
 # FireHzd_Helios WIKI
 
-Welcome to the Wiki, please refer to this webpage as a resource on how to run experiments, maintain, and assemble the ASTROS platforms.
+Welcome to the Wiki, please refer to this webpage as a resource on how to run experiments, maintain, and assemble the TVC Vehicle.
 
 This wiki will be broken into a few sections by topic. Please see the following for more information:
 
-* [Differential Hardware](https://github.com/liurobinn/FireHzd_Helios/wiki/FireHzd_Helios-Hardware)
-* [Differential Software](https://github.com/liurobinn/FireHzd_Helios/wiki/FireHzd_Helios-Software)
+* [Flight Computer Hardware](https://github.com/liurobinn/FireHzd_Helios/wiki/FireHzd_Helios-Hardware)
+* [Flight Computer Software](https://github.com/liurobinn/FireHzd_Helios/wiki/FireHzd_Helios-Software)
 * [Design Reviews](https://github.com/liurobinn/FireHzd_Helios/wiki/FireHzd_Helios-Reviews)
 * [Acronyms and Tags](https://github.com/liurobinn/FireHzd_Helios/wiki/Acronyms-and-Tags)
 
