@@ -9,7 +9,7 @@ This wiki will be broken into a few sections by topic. Please see the following 
 * [Design Reviews](https://github.com/liurobinn/FireHzd_Helios/wiki/FireHzd_Helios-Reviews)
 * [Acronyms and Tags](https://github.com/liurobinn/FireHzd_Helios/wiki/Acronyms-and-Tags)
 
-## Lab Standard Versions
+## Project Standard Versions
 - MATLAB: _R2022b_
 - SolidWorks: _2022_
 
@@ -23,7 +23,7 @@ This wiki will be broken into a few sections by topic. Please see the following 
 * Revisions should be mentioned in README, title blocks, and comments, as well as in the directory name. E.g. `cmp_pbb_reva`.
 * Some projects, such as PCBs, are considered subsystems themselves, and their name should reflect this. For example, the first revision of the IMU interface board is located under `ASTROS/subsystems/SENS/IMU/imu_i2b_reva`.
 ### Mechanical
-_TODO_
+* Every mechanical design cadfile should be well-documented with designer, date and revision included.
 ### Electrical
 * Every schematic should have a title block on the first page with RE, date, general description, etc.
 ### Software
