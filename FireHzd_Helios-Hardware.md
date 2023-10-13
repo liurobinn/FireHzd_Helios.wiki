@@ -4,6 +4,8 @@
 * [IC REG BUCK ADJUSTABLE 4A 8SOIC](https://www.semicon.sanken-ele.co.jp/sk_content/nr119e_ds_en.pdf)
 ## Resistor
 * [RES 510K OHM 5% 1/10W 0603](https://www.seielect.com/catalog/sei-rmcf_rmcp.pdf)
+* [RES SMD 22 OHM 5% 1/4W 0603](https://fscdn.rohm.com/en/products/databook/datasheet/passive/resistor/chip_resistor/esr-e.pdf)
+* [RES SMD 2.7K OHM 5% 1/4W 0603](https://fscdn.rohm.com/en/products/databook/datasheet/passive/resistor/chip_resistor/esr-e.pdf)
 ## Capacitor
 * [CAP CER 0.1UF 35V X7R 0603](https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/1882/GMK107B7104KAHT_SS.pdf)
 * [CAP CER 10UF 35V X5R 0603](https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM188R6YA106MA73-01A.pdf)
