@@ -11,3 +11,5 @@
 * [CAP CER 22UF 16V X5R 0603](https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/2139/CL10A226MO7JZNC_Spec.pdf)
 ## Diode
 * [DIODE SCHOTTKY 40V 5A SMC](https://www.diodes.com/assets/Datasheets/B520C-B560C.pdf)
+## Inductor
+* [FIXED IND 10UH 5.5A 20 MOHM SMD](https://www.bourns.com/docs/Product-Datasheets/SRR1260.pdf)
