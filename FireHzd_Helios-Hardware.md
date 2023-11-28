@@ -29,3 +29,5 @@
 * [USB TYPE C R/A SMT 16PIN](https://cdn.amphenol-cs.com/media/wysiwyg/files/documentation/datasheet/inputoutput/io_usb_type_c_connector_cable.pdf)
 ## Terminal Block
 * [TERM BLK 10P SIDE ENT 3.5MM PCB](https://www.on-shore.com/wp-content/uploads/OSTTEXX0104.pdf)
+## Alarm
+* [BUZZER PIEZO 3V 9MMX9MM SMD](https://www.cuidevices.com/product/resource/cpt-9019b-smt-tr.pdf)
