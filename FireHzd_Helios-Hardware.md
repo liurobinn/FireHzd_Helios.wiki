@@ -33,3 +33,5 @@
 * [BUZZER PIEZO 3V 9MMX9MM SMD](https://www.cuidevices.com/product/resource/cpt-9019b-smt-tr.pdf)
 ## Accelerometer
 * [IMU ACCEL/GYRO 3-AXIS I2C 24QFN](https://invensense.tdk.com/wp-content/uploads/2015/02/MPU-6000-Datasheet1.pdf)
+## Pressure Sensor
+* [SENSOR 17.4PSIA 24BIT](https://www.te.com/usa-en/product-MS561101BA03-50.datasheet.pdf)
