@@ -27,3 +27,5 @@
 * [SWITCH SLIDE SPDT 6A 120V](https://www.ckswitches.com/media/1429/1000.pdf)
 ## USB
 * [USB TYPE C R/A SMT 16PIN](https://cdn.amphenol-cs.com/media/wysiwyg/files/documentation/datasheet/inputoutput/io_usb_type_c_connector_cable.pdf)
+## Terminal Block
+* [TERM BLK 10P SIDE ENT 3.5MM PCB](https://www.on-shore.com/wp-content/uploads/OSTTEXX0104.pdf)
