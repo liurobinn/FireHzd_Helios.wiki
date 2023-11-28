@@ -25,3 +25,5 @@
 * [MOSFET P-CH 20V 89A POWERDI3333](https://www.diodes.com/assets/Datasheets/DMP2005UFG.pdf)
 ## Switch
 * [SWITCH SLIDE SPDT 6A 120V](https://www.ckswitches.com/media/1429/1000.pdf)
+## USB
+* [USB TYPE C R/A SMT 16PIN](https://cdn.amphenol-cs.com/media/wysiwyg/files/documentation/datasheet/inputoutput/io_usb_type_c_connector_cable.pdf)
