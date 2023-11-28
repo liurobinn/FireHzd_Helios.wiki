@@ -23,3 +23,5 @@
 * [LED RGB CLEAR 4SMD](https://everlightamericas.com/index.php?controller=attachment&id_attachment=1010)
 ## Transistor
 * [MOSFET P-CH 20V 89A POWERDI3333](https://www.diodes.com/assets/Datasheets/DMP2005UFG.pdf)
+## Switch
+* [SWITCH SLIDE SPDT 6A 120V](https://www.ckswitches.com/media/1429/1000.pdf)
