@@ -15,5 +15,6 @@
 ## Diode
 * [DIODE SCHOTTKY 40V 5A SMC](https://www.diodes.com/assets/Datasheets/B520C-B560C.pdf)
 * [DIODE ZENER 3.3V 300MW SOD323](https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/9/MM3ZyyyT1G_SZMM3ZyyyT1G_Series_rev.11_Sep2014.pdf)
+* [DIODE SCHOTTKY 23V 1A SOD323](https://www.st.com/content/ccc/resource/technical/document/datasheet/group1/81/a4/1f/0e/ca/8c/47/ba/CD00012201/files/CD00012201.pdf/jcr:content/translations/en.CD00012201.pdf)
 ## Inductor
 * [FIXED IND 10UH 5.5A 20 MOHM SMD](https://www.bourns.com/docs/Product-Datasheets/SRR1260.pdf)
