@@ -18,3 +18,5 @@
 * [DIODE SCHOTTKY 23V 1A SOD323](https://www.st.com/content/ccc/resource/technical/document/datasheet/group1/81/a4/1f/0e/ca/8c/47/ba/CD00012201/files/CD00012201.pdf/jcr:content/translations/en.CD00012201.pdf)
 ## Inductor
 * [FIXED IND 10UH 5.5A 20 MOHM SMD](https://www.bourns.com/docs/Product-Datasheets/SRR1260.pdf)
+## LED
+* [LED RGB CLEAR 4SMD](https://everlightamericas.com/index.php?controller=attachment&id_attachment=1010)
