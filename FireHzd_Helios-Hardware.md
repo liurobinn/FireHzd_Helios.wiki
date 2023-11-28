@@ -21,3 +21,5 @@
 * [FIXED IND 10UH 300MA](https://search.murata.co.jp/Ceramy/image/img/P02/JELF243B-0086.pdf)
 ## LED
 * [LED RGB CLEAR 4SMD](https://everlightamericas.com/index.php?controller=attachment&id_attachment=1010)
+## Transistor
+* [MOSFET P-CH 20V 89A POWERDI3333](https://www.diodes.com/assets/Datasheets/DMP2005UFG.pdf)
