@@ -16,6 +16,7 @@
 * [CAP SMD,0805,X5R,10UF,10%,25V](https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/5660/3372_0805W106K250CC.pdf)
 * [CAP CER 1UF 16V X7R 0603](https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/4551/0603B105K160XD.pdf)
 * [CAP CER 10000PF 50V X7R 0603](https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/4174/0603B103K500SD.pdf)
+* [CAP CER 0.1UF 50V X7R 0603](https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/4564/0603B104K500XD.pdf)
 ## Diode
 * [DIODE SCHOTTKY 40V 5A SMC](https://www.diodes.com/assets/Datasheets/B520C-B560C.pdf)
 * [DIODE ZENER 3.3V 300MW SOD323](https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/9/MM3ZyyyT1G_SZMM3ZyyyT1G_Series_rev.11_Sep2014.pdf)
